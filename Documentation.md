@@ -78,6 +78,22 @@ Example Usage:
 ✓ Housekeeping reports sane values for reference voltages, *NOT* loading wrapper
 ```
 
+```
+# load_wrapper --help
+usage: load_wrapper [-h] [--FPE-number [N]] [--debug] wrapper_version
+
+Load the FPE wrapper
+
+positional arguments:
+  wrapper_version   The version of the wrapper to load. Must be one of either
+                    6.1.1, 6.0.5772, 6.1t.1, 6.1.4, 6.1t.4, 6.1.5, or 6.1t.5
+
+optional arguments:
+  -h, --help        show this help message and exit
+  --FPE-number [N]  which FPE to use
+  --debug           Enable debugging output
+```
+
 ### house_keeping
 
 This script measures the housekeeping and reports it to a table via command line.
@@ -85,6 +101,14 @@ This script measures the housekeeping and reports it to a table via command line
 It also looks up what the reference values should be for the Observatory Simulator when available
 
 Example Usage:
+
+
+```
+# house_keeping --samples 20 --channels pt1000_sensor_2
+Samples: 20
+                 Expected    Average     STD
+pt1000_sensor_2  -97.4000 C  -95.2357 C  0.0114 C
+```
 
 ```
 # house_keeping --help
@@ -102,20 +126,78 @@ optional arguments:
                         channels to report (defaults to all channels)
 ```
 
-```
-# house_keeping --samples 20 --channels pt1000_sensor_2
-Samples: 20
-                 Expected    Average     STD
-pt1000_sensor_2  -97.4000 C  -95.2357 C  0.0114 C
-```
-
-### sequencer_program
+### upload_fpe_program
 
 This script loads a sequencer program to the DHU, written in the sequencer *Domain Specific Language* (DSL).
 
 Example Usage:
 
 ```
-# sequencer_program program.fpe
+# upload_fpe_program program.fpe
 Loaded program from program.fpe
+```
+
+```
+# upload_fpe_program --help
+usage: upload_fpe_program [-h] [--FPE-number [N]] [--debug] [program]
+
+Load a FPE sequencer DSL program to the DHU
+
+positional arguments:
+  program
+
+optional arguments:
+  -h, --help        show this help message and exit
+  --FPE-number [N]  which FPE to use
+  --debug           print debugging information
+```
+
+### compile_program_bytes
+
+This compiles a byte file representing the programs specified in a text file containing code written in the sequencer *Domain Specific Language* (DSL).
+
+Example usage:
+
+```
+# compile_program_bytes program.fpe /tmp/prg.bytes
+Wrote output to file /tmp/prg.bytes
+```
+
+```
+# compile_program_bytes --help
+usage: compile_program_bytes [-h] [program] [output]
+
+Compile program byte code for a FPE sequencer DSL program
+
+positional arguments:
+  program
+  output
+
+optional arguments:
+  -h, --help  show this help message and exit
+```
+
+### compile_sequencer_bytes
+
+This compiles a byte file representing the sequences specified in a text file containing code written in the sequencer *Domain Specific Language* (DSL).
+
+Example usage:
+
+```
+# compile_sequencer_bytes program.fpe /tmp/seqs.bytes
+Wrote output to file /tmp/seqs.bytes
+```
+
+```
+# compile_sequencer_bytes --help
+usage: compile_sequencer_bytes [-h] [program] [output]
+
+Compile sequencer byte code for a FPE sequencer DSL program
+
+positional arguments:
+  program
+  output
+
+optional arguments:
+  -h, --help  show this help message and exit
 ```
