@@ -57,8 +57,7 @@ If for some reason you need to *reinstall* this software (for instance because t
 ```
 # cd FPE
 # git pull origin master
-# rm -rf setup.py testsuite/venv
-# make -C FPE install_testsuite
+# make reinstall_testsuite
 ```
 
 ## CLI Tools
