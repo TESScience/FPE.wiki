@@ -1,1 +1,2 @@
-Welcome to the FPE wiki!
+ - [CLI `tessfpe` Documentation](https://github.com/TESScience/FPE/wiki/CLI-tessfpe-Documentation)
+ - [FPE DSL]()
