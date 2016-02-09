@@ -21,6 +21,15 @@ To install in a sandboxed environment, run the following commands at command lin
 
 This will take some time, since `tessfpe` depends on [numpy](http://www.numpy.org/) and [pandas](http://pandas.pydata.org/) which requires compilation.
 
+### Reinstallation
+
+If you need to reinstall the software for some reason, type:
+
+```
+# cd FPE/testsuite
+# make reinstall
+```
+
 ## Setting Up the Shell
 
 First, you need to determine which shell script you are running.  Type:
