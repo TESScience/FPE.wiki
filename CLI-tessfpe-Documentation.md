@@ -52,7 +52,7 @@ If for some reason you need to *reinstall* this software (for instance because t
 # make -C FPE install_testsuite
 ```
 
-## Scripts
+## CLI Tools
 
 If you followed the above installation procedure, there will be a directory `FPE/testsuite/venv/bin` containing various scripts useful.
 
@@ -151,54 +151,48 @@ optional arguments:
   --debug           print debugging information
 ```
 
-### `compile_program_bytes`
+### `start_frames`
 
-This compiles a byte file representing the programs specified in a text file containing code written in the sequencer *Domain Specific Language* (DSL).
+This script starts running frames.
 
-Example usage:
-
-```
-# compile_program_bytes program.fpe /tmp/prg.bytes
-Wrote output to file /tmp/prg.bytes
-```
+Example Usage:
 
 ```
-# compile_program_bytes --help
-usage: compile_program_bytes [-h] [program] [output]
+# start_frames
+Starting frames...
+```
 
-Compile program byte code for a FPE sequencer DSL program
+```
+# start_frames --help
+usage: start_frames [-h] [--FPE-number [N]]
 
-positional arguments:
-  program
-  output
+Start running frames
 
 optional arguments:
-  -h, --help  show this help message and exit
+  -h, --help        show this help message and exit
+  --FPE-number [N]  which FPE to use
 ```
 
-### `compile_sequencer_bytes`
+### `stop_frames`
 
-This compiles a byte file representing the sequences specified in a text file containing code written in the sequencer *Domain Specific Language* (DSL).
+This script starts running frames.
 
-Example usage:
-
-```
-# compile_sequencer_bytes program.fpe /tmp/seqs.bytes
-Wrote output to file /tmp/seqs.bytes
-```
+Example Usage:
 
 ```
-# compile_sequencer_bytes --help
-usage: compile_sequencer_bytes [-h] [program] [output]
+# stop_frames
+Frames Stopped...
+```
 
-Compile sequencer byte code for a FPE sequencer DSL program
+```
+# stop_frames --help
+usage: stop_frames [-h] [--FPE-number [N]]
 
-positional arguments:
-  program
-  output
+Stop running frames
 
 optional arguments:
-  -h, --help  show this help message and exit
+  -h, --help        show this help message and exit
+  --FPE-number [N]  which FPE to use
 ```
 
 ### `observatory_simulator_version`
