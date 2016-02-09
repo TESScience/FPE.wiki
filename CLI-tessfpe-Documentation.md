@@ -1,4 +1,4 @@
-# CLI tessfpe Tools
+# CLI `tessfpe` Documentation
 
 The following documents how to use the Observatory Simulator with the `tessfpe` python module and its associated command line tools. This software can be found at:
 
@@ -23,16 +23,26 @@ To install in a sandboxed environment, run the following commands at command lin
 
 This will take some time, since `tessfpe` depends on [numpy](http://www.numpy.org/) and [pandas](http://pandas.pydata.org/) which requires compilation.
 
-To use the software, type:
+## Setting Up the Shell
+
+First, you need to determine which shell script you are running.  Type:
 
 ```
-# source FPE/testsuite/venv/bin/activate
+# ps -p $$ | tail -1 | cut -d ' ' -f7
 ```
 
-If you are using `tcsh`, type:
+This will print out `bash` or `tcsh`.
+
+  - If you are running `bash`, type:
 
 ```
-# . FPE/testsuite/venb/bin/activate.csh
+# . FPE/testsuite/venv/bin/activate
+```
+
+  - If you are using `tcsh`, type:
+
+```
+# source FPE/testsuite/venv/bin/activate.csh
 ```
 
 If for some reason you need to *reinstall* this software (for instance because there has been a revision), do the following:
@@ -73,9 +83,9 @@ Example Usage:
 
 ```
 # load_wrapper 6.1.5
-✓ Wrapper version 6.1.5 has successfully been loaded
+Wrapper version 6.1.5 has successfully been loaded ✓
 # load_wrapper 6.1.5
-✓ Housekeeping reports sane values for reference voltages, *NOT* loading wrapper
+Housekeeping reports sane values for reference voltages, *NOT* loading wrapper ✓
 ```
 
 ```
