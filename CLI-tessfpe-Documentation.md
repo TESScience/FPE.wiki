@@ -1,5 +1,3 @@
-# CLI `tessfpe` Documentation
-
 The following documents how to use the Observatory Simulator with the `tessfpe` python module and its associated command line tools. This software can be found at:
 
 [https://github.com/TESScience/FPE/](https://github.com/TESScience/FPE/)
@@ -56,22 +54,13 @@ If for some reason you need to *reinstall* this software (for instance because t
 
 ## Scripts
 
-If you followed the above installation procedure, there will be a directory `FPE/testsuite/venv/bin` containing various scripts useful for testing.
+If you followed the above installation procedure, there will be a directory `FPE/testsuite/venv/bin` containing various scripts useful.
 
 We describe these tests below:
 
-### observatory_simulator_version
+The first script you will have to use is `load_wrapper`, to load the FPE wrapper.
 
-This script creates a UDP socket connection to the Observatory Simulator and prints the firmware version number, provided it is turned on and connected:
-
-Example Usage:
-
-```
-# observatory_simulator_version
-Observatory Simulator Version 1.7b - Dec  3 2015 11:11:20
-```
-
-### load_wrapper
+### `load_wrapper`
 
 This script loads the wrapper binary for the FPGA.
 
@@ -104,7 +93,7 @@ optional arguments:
   --debug           Enable debugging output
 ```
 
-### house_keeping
+### `house_keeping`
 
 This script measures the housekeeping and reports it to a table via command line.
 
@@ -136,7 +125,7 @@ optional arguments:
                         channels to report (defaults to all channels)
 ```
 
-### upload_fpe_program
+### `upload_fpe_program`
 
 This script loads a sequencer program to the DHU, written in the sequencer *Domain Specific Language* (DSL).
 
@@ -162,7 +151,7 @@ optional arguments:
   --debug           print debugging information
 ```
 
-### compile_program_bytes
+### `compile_program_bytes`
 
 This compiles a byte file representing the programs specified in a text file containing code written in the sequencer *Domain Specific Language* (DSL).
 
@@ -187,7 +176,7 @@ optional arguments:
   -h, --help  show this help message and exit
 ```
 
-### compile_sequencer_bytes
+### `compile_sequencer_bytes`
 
 This compiles a byte file representing the sequences specified in a text file containing code written in the sequencer *Domain Specific Language* (DSL).
 
@@ -210,4 +199,15 @@ positional arguments:
 
 optional arguments:
   -h, --help  show this help message and exit
+```
+
+### `observatory_simulator_version`
+
+This script creates a UDP socket connection to the Observatory Simulator and prints the firmware version number, provided it is turned on and connected:
+
+Example Usage:
+
+```
+# observatory_simulator_version
+Observatory Simulator Version 1.7b - Dec  3 2015 11:11:20
 ```
