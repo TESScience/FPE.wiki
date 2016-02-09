@@ -64,7 +64,7 @@ The first script you will have to use is `load_wrapper`, to load the FPE wrapper
 
 This script loads the wrapper binary for the FPGA.
 
-It is necessary to run this script *before* taking images or gathering housekeeping data.
+It is necessary to run this script **before** taking images or gathering housekeeping data.
 
 It first performs some diagnostics to determine if it is necessary to load the wrapper.
 
@@ -110,6 +110,24 @@ pt1000_sensor_2  -97.4000 C  -95.2357 C  0.0114 C
 ```
 
 ```
+# house_keeping --samples 20 --channels pt1000_sensor_* --sort
+Samples: 20
+                  Expected     Average      STD
+pt1000_sensor_1   -127.4300 C  -121.3892 C  0.0048 C
+pt1000_sensor_10  77.1400 C    80.7185 C    0.1977 C
+pt1000_sensor_11  126.1400 C   128.3806 C   0.0082 C
+pt1000_sensor_12  23.9200 C    27.6500 C    0.0128 C
+pt1000_sensor_2   -97.4000 C   -95.2586 C   0.0098 C
+pt1000_sensor_3   -64.0900 C   -61.4833 C   0.0096 C
+pt1000_sensor_4   -46.1800 C   -43.3878 C   0.0117 C
+pt1000_sensor_5   -24.9500 C   -22.0041 C   0.0091 C
+pt1000_sensor_6   0.5100 C     3.5735 C     0.0084 C
+pt1000_sensor_7   22.1300 C    25.3609 C    0.0116 C
+pt1000_sensor_8   45.1600 C    48.8051 C    0.1128 C
+pt1000_sensor_9   48.2300 C    52.0098 C    0.1805 C
+```
+
+```
 # house_keeping --help
 usage: house_keeping [-h] [--FPE-number [N]] [--samples [N]] [--precision [N]]
                      [--channels CHANNELS [CHANNELS ...]]
@@ -123,6 +141,43 @@ optional arguments:
   --precision [N]       number of digits of precision to use when outputting
   --channels CHANNELS [CHANNELS ...]
                         channels to report (defaults to all channels)
+```
+
+### `digital_house_keeping`
+
+This returns the *digital* housekeeping as reported by the on-board FPGA.
+
+Example Usage:
+
+```
+# digital_house_keeping
+{
+    "charge_pump_ena": 1,
+    "cmd_sbit_err_cnt": 0,
+    "force_status": 0,
+    "frames_xmt": 1,
+    "hsk_samples_per_frame": 32,
+    "hsk_sbit_err_cnt": 0,
+    "hsk_time_btn_samples": 5000,
+    "hsk_time_conv": 16,
+    "hsk_total_samples": 128,
+    "leds_off": 0,
+    "prg_fs_ptr": 0,
+    "seq_sbit_err_cnt": 0,
+    "test_mode": 0,
+    "version": 2004
+}
+```
+
+```
+digital_house_keeping --help
+usage: digital_house_keeping [-h] [--FPE-number [N]]
+
+Get the digital housekeeping data
+
+optional arguments:
+  -h, --help        show this help message and exit
+  --FPE-number [N]  which FPE to use
 ```
 
 ### `upload_fpe_program`
