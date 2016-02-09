@@ -130,9 +130,9 @@ pt1000_sensor_9   48.2300 C    52.0098 C    0.1805 C
 ```
 # house_keeping --help
 usage: house_keeping [-h] [--FPE-number [N]] [--samples [N]] [--precision [N]]
-                     [--channels CHANNELS [CHANNELS ...]]
+                     [--channels CHANNELS [CHANNELS ...]] [--debug] [--sort]
 
-Get the housekeeping data for specified parameters
+Get the analogue housekeeping data for specified parameters
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -140,7 +140,10 @@ optional arguments:
   --samples [N]         number of samples to take
   --precision [N]       number of digits of precision to use when outputting
   --channels CHANNELS [CHANNELS ...]
-                        channels to report (defaults to all channels)
+                        channels to report ; can accept UNIX-style wild cards
+                        (defaults to *)
+  --debug               Enable debugging output
+  --sort                Sort the housekeeping channels
 ```
 
 ### `digital_house_keeping`
