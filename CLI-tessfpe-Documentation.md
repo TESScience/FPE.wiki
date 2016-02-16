@@ -76,7 +76,7 @@ It is necessary to run this script **before** taking images or gathering houseke
 
 It first performs some diagnostics to determine if it is necessary to load the wrapper.
 
-***This script will not load the wrapper if it is not necessary to do so.***
+***This script will not load the wrapper another wrapper has been properly loaded.***
 
 Example Usage:
 
