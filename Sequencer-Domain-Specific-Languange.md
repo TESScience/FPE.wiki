@@ -1,5 +1,6 @@
-## Sequencer Language
+## Introduction
 The FPE orchestrates CCD clocking and data acquisition via a series of clock sequences and a program that emits them in the appropriate order. The sequencer language provides a compact way to create and document the sequences and program.
+
 ### Comments
 The sequencer language uses classic C-style comments.
 
