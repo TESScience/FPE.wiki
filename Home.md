@@ -1,2 +1,2 @@
- - [CLI `tessfpe` Documentation](https://github.com/TESScience/FPE/wiki/CLI-tessfpe-Documentation)
- - [Sequencer Language](https://github.com/TESScience/FPE/wiki/Sequencer-Languange)
+ - [CLI `tessfpe` Documentation](/TESScience/FPE/wiki/CLI-tessfpe-Documentation)
+ - [Sequencer Language](/TESScience/FPE/wiki/Sequencer-Domain-Specific-Language)
