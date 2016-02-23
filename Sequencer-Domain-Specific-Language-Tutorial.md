@@ -1,6 +1,8 @@
 ## Introduction
 The FPE orchestrates CCD clocking and data acquisition via a series of clock sequences and a program that emits them in the appropriate order. The sequencer language provides a compact way to create and document the sequences and program.
 
+To upload the FPE to the Observatory Simulator server, use the [`upload_fpe_program`](https://github.com/TESScience/FPE/wiki/CLI-tessfpe-Documentation#upload_fpe_program) script described in the `tessfpe` documentation.
+
 ### Comments
 The sequencer language uses classic C-style comments.
 
@@ -16,7 +18,7 @@ For convenience, the sequencer language allows you to compute constants and defi
 	parameter prescan = 11;
 	parameter physical_columns = prescan+columns;
 
-define named constant parameters. You may use a named parameter or an expression wherever you'd use a numeric constant.
+...define named constant parameters. You may use a named parameter or an expression wherever you'd use a numeric constant.
 
 ### Sequences
 A typical sequence block looks like:
