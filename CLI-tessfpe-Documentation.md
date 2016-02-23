@@ -197,6 +197,8 @@ optional arguments:
 
 This script loads a sequencer program to the DHU, written in the sequencer *Domain Specific Language* (DSL).
 
+See [The Sequencer Domain Specific Language Tutorial](https://github.com/TESScience/FPE/wiki/Sequencer-Domain-Specific-Language-Tutorial).
+
 Example Usage:
 
 ```
