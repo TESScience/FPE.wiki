@@ -1,5 +1,5 @@
  - [CLI `tessfpe` Documentation](/TESScience/FPE/wiki/CLI-tessfpe-Documentation)
- - [Sequencer Domain Specific Language Tutorial](/TESScience/FPE/wiki/Sequencer-Domain-Specific-Language)
+ - [Sequencer Domain Specific Language Tutorial](/TESScience/FPE/wiki/Sequencer-Domain-Specific-Language-Tutorial)
  - Manuals
    - [6.1 RR9 Manual (PDF)](https://github.com/TESScience/FPE/raw/master/Releases/FPE-6.1-RR9/AE.pdf)
    - [6.2 RR9 Manual (PDF)](https://github.com/TESScience/FPE/raw/FPE-6.2/Releases/FPE-6.2-RR9/FPE.pdf)
