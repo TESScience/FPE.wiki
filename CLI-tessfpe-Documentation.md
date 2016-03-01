@@ -7,16 +7,25 @@ The following documents how to use the Observatory Simulator with the `tessfpe` 
 The only things that must be installed on the platform prior to using this software are:
 
 1. A C/C++ compiler, such at gcc or llvm
-2. Python 2.7
+2. Python 2.7 and Development Headers
 3. Python [virtualenv](https://virtualenv.readthedocs.org/en/latest/)
 4. [GIT](https://git-scm.com/)
-5. the [make](http://linux.die.net/man/1/make) utility
+5. The UNIX [make](http://linux.die.net/man/1/make) utility
 
 To install in a sandboxed environment, run the following commands at command line:
 
 ```
 # git clone https://github.com/TESScience/FPE.git
 # make -C FPE install_testsuite
+```
+
+You might want to use a particular branch, such as `development` or `FPE-6.2-devel`.  If you want to install using a particular branch, type:
+
+```
+# git clone https://github.com/TESScience/FPE.git
+# cd FPE
+# git fetch origin <branch name>
+# make install_testsuite
 ```
 
 This will take some time, since `tessfpe` depends on [numpy](http://www.numpy.org/) and [pandas](http://pandas.pydata.org/) which requires compilation.
