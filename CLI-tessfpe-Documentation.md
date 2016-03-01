@@ -28,7 +28,7 @@ You might want to use a particular branch, such as `development` or `FPE-6.2-dev
 # make install_testsuite
 ```
 
-This will take some time, since `tessfpe` depends on [numpy](http://www.numpy.org/) and [pandas](http://pandas.pydata.org/) which requires compilation.
+Installation will take some time, since `tessfpe` depends on [numpy](http://www.numpy.org/) and [pandas](http://pandas.pydata.org/) which require compilation.
 
 ### Reinstallation
 
